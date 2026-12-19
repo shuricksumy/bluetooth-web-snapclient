@@ -6,7 +6,7 @@
 # sha256 digest the GitHub API publishes. The "with-pipewire" variant is the one
 # that matters -- the plain package installs cleanly and then rejects
 # "--player pipewire" only at runtime.
-FROM --platform=$BUILDPLATFORM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS snapcast
+FROM --platform=$BUILDPLATFORM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS snapcast
 
 ARG TARGETARCH
 ARG SNAPCAST_VERSION=latest
@@ -37,7 +37,7 @@ RUN set -eu; \
 
 
 # --- Stage 1: runtime ---
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
 
 ARG REFRESH_WEEK=0
 
